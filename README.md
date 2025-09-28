@@ -51,3 +51,4 @@ A few main focus questions:
 
 * FanDuel (NY), BetMGM  (NY), Caesars   (NY), WynnBET   (NY), BetRivers  (NY), DraftKings (NY), PointsBet (NY)
 
+`If you have some question in this project, feel free to reach out.`
