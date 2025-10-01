@@ -1,5 +1,3 @@
-![Screenshot](https://github.com/wrcarpenter/MMA-Handicapping-Model/blob/main/Project-Image.jpg)
-
 # Mixed Martial Arts (MMA) Betting Model
 
 > "Slow is smooth, smooth is fast" - Conor Mcgregor
@@ -51,4 +49,3 @@ A few main focus questions:
 
 * FanDuel (NY), BetMGM  (NY), Caesars   (NY), WynnBET   (NY), BetRivers  (NY), DraftKings (NY), PointsBet (NY)
 
-`If you have some question in this project, feel free to reach out.`
